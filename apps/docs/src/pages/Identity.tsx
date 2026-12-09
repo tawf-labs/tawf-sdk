@@ -20,7 +20,7 @@ export default function Identity() {
         badge="Identity"
         title="Tawf ID (TID)"
         subtitle="Soulbound, zero-knowledge identity"
-        description="One person, one ID, one vote. Backed by ERC-5192 contracts on Ethereum and ZK proofs for sensitive claims."
+        description="One person, one ID, one vote. ZK proofs for sensitive claims. Designed to run on Arbitrum, secured by Ethereum. Arbitrum deployment is planned."
         background="green"
       />
 
@@ -88,7 +88,7 @@ console.log(doc.verificationMethod);`}
           <div className="flex items-start gap-3 p-6 bg-tawf-sand/50 rounded-2xl border border-tawf-green/10">
             <ShieldCheck className="w-6 h-6 text-tawf-green shrink-0 mt-0.5" />
             <p className="text-tawf-ink/70 text-sm leading-relaxed">
-              Identity contracts run on Ethereum. The soulbound token uses ERC-5192 so a TID
+              Designed to run on Arbitrum, secured by Ethereum. Arbitrum deployment is planned. The soulbound token uses ERC-5192 so a TID
               can never be transferred or sold, which keeps DAO voting fair.
             </p>
           </div>

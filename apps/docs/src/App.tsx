@@ -81,7 +81,7 @@ export default function App() {
             <img src="/images/tawftransparent.png" alt="Tawf" className="-ml-3 h-24 w-auto mb-2" />
             <h3 className="sr-only">tawf-sdk</h3>
             <p className="text-sm max-w-sm leading-relaxed">
-              TypeScript SDKs and smart contracts for the Tawf Islamic Foundation ecosystem.
+              TypeScript SDKs and smart contracts for the Tawf Foundation ecosystem.
             </p>
           </div>
 
@@ -106,7 +106,7 @@ export default function App() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-white/10 text-xs">
-          <p>&copy; {new Date().getFullYear()} Tawf Islamic Foundation. Apache 2.0</p>
+          <p>&copy; {new Date().getFullYear()} Tawf Foundation. Apache 2.0</p>
         </div>
       </footer>
     </div>

@@ -8,7 +8,7 @@ const IDENTITY_PACKAGES = [
   ['@tawf/types', 'Shared TypeScript types for the Tawf DID protocol'],
   ['@tawf/wallet-sdk', 'React Native SDK for TID wallet integration'],
   ['@tawf/did-method', 'did:tawf DID method spec and universal resolver'],
-  ['@tawf/solidity-contracts', 'Ethereum Solidity contracts, ERC-5192 SBT and merkle anchoring'],
+  ['@tawf/solidity-contracts', 'Solidity contracts, ERC-5192 SBT and merkle anchoring'],
   ['@tawf/compact-contracts', 'Midnight Network Compact ZK smart contracts'],
   ['@tawf/bridge-relayer', 'Cross-chain message relay service'],
 ];
@@ -25,14 +25,14 @@ const CARDS = [
     to: '/identity',
     Glyph: IdentityGlyph,
     title: 'Identity',
-    desc: 'The Tawf ID (TID) stack. A soulbound, zero-knowledge identity credential backed by ERC-5192 contracts on Ethereum.',
+    desc: 'The Tawf ID (TID) stack. A soulbound, zero-knowledge identity credential using ERC-5192. Designed to run on Arbitrum, secured by Ethereum. Arbitrum deployment is planned.',
     packages: IDENTITY_PACKAGES,
   },
   {
     to: '/notarization',
     Glyph: NotarizationGlyph,
     title: 'Notarization',
-    desc: 'The tawf-verify stack. Batch-anchor off-chain records to Ethereum and verify them without trusting the operator.',
+    desc: 'The tawf-verify stack. Batch-anchor off-chain records on chain and verify them without trusting the operator. Arbitrum deployment is planned.',
     packages: VERIFY_PACKAGES,
   },
 ];
