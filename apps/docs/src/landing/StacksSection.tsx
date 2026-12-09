@@ -25,14 +25,14 @@ const CARDS = [
     to: '/identity',
     Glyph: IdentityGlyph,
     title: 'Identity',
-    desc: 'The Tawf ID (TID) stack. A soulbound, zero-knowledge identity credential backed by ERC-5192 contracts on Arbitrum, secured by Ethereum.',
+    desc: 'The Tawf ID (TID) stack. A soulbound, zero-knowledge identity credential using ERC-5192. Designed to run on Arbitrum, secured by Ethereum. Arbitrum deployment is planned.',
     packages: IDENTITY_PACKAGES,
   },
   {
     to: '/notarization',
     Glyph: NotarizationGlyph,
     title: 'Notarization',
-    desc: 'The tawf-verify stack. Batch-anchor off-chain records on Arbitrum and verify them without trusting the operator.',
+    desc: 'The tawf-verify stack. Batch-anchor off-chain records on chain and verify them without trusting the operator. Arbitrum deployment is planned.',
     packages: VERIFY_PACKAGES,
   },
 ];

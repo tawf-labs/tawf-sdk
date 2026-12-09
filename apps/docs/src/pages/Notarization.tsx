@@ -18,7 +18,7 @@ export default function Notarization() {
         badge="Notarization"
         title="tawf-verify"
         subtitle="A notary, not a custodian"
-        description="Batch-anchor off-chain records on Arbitrum and let donors verify a receipt without trusting the operator."
+        description="Batch-anchor off-chain records on chain and let donors verify a receipt without trusting the operator. Arbitrum deployment is planned."
         background="green"
       />
 
@@ -66,7 +66,7 @@ const leaf = leafHash(canonicalize(record));
 
 const tree = buildMerkleTree([leaf, otherLeaf]);
 const proof = tree.getProof(leaf);
-console.log(tree.root); // anchored on Arbitrum, secured by Ethereum`}
+console.log(tree.root); // root to anchor on chain`}
             />
           </div>
 

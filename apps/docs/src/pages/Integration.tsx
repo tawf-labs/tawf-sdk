@@ -13,12 +13,8 @@ pnpm add @tawf/types @tawf/wallet-sdk`,
   },
   {
     title: 'Choose a chain',
-    body: 'Built on Arbitrum, secured by Ethereum. Test on the Arbitrum Sepolia testnet first, then point RPC_URL at Arbitrum One once mainnet is live.',
-    code: `# testnet (Arbitrum Sepolia)
-export RPC_URL=https://sepolia-rollup.arbitrum.io/rpc
-
-# mainnet (planned, Arbitrum One)
-export RPC_URL=https://arb1.arbitrum.io/rpc`,
+    body: 'Arbitrum Sepolia support is planned. Deployment addresses and RPC settings will be listed here once the contracts are live.',
+    code: `# RPC settings: coming once the contracts are live`,
   },
   {
     title: 'Wire identity',
