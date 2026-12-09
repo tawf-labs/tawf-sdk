@@ -13,11 +13,11 @@ pnpm add @tawf/types @tawf/wallet-sdk`,
   },
   {
     title: 'Choose a chain',
-    body: 'The core runs on Ethereum. Testnets target Sepolia, and mainnet targets Arbitrum for lower gas while keeping Ethereum security.',
-    code: `# testnet
-export RPC_URL=https://sepolia.infura.io/v3/YOUR_KEY
+    body: 'Built on Arbitrum, secured by Ethereum. Test on the Arbitrum Sepolia testnet first, then point RPC_URL at Arbitrum One once mainnet is live.',
+    code: `# testnet (Arbitrum Sepolia)
+export RPC_URL=https://sepolia-rollup.arbitrum.io/rpc
 
-# mainnet (planned)
+# mainnet (planned, Arbitrum One)
 export RPC_URL=https://arb1.arbitrum.io/rpc`,
   },
   {
